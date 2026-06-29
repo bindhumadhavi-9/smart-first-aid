@@ -1,0 +1,6 @@
+{
+  "name": "Quick Aid - Smart First Aid & Emergency Care System",
+  "description": "An offline-capable first aid and emergency care system featuring an interactive human body model, symptom checker, kit manager, learning center, emergency contacts, and medical utilities.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
